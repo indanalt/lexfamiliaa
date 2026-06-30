@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexFamilia – Pusat Informasi Hukum Keluarga Islam</title>
+  <meta name="description" content="LexFamilia adalah website edukasi tentang Hukum Keluarga Islam yang membahas prinsip, hak dan kewajiban, keluarga sakinah, serta peraturan hukum keluarga Islam di Indonesia." />
+  <meta name="keywords" content="Hukum Keluarga Islam, LexFamilia, Keluarga Sakinah, Hukum Islam, Perkawinan Islam, Kompilasi Hukum Islam, UIN Sunan Gunung Djati Bandung" />
+  <meta name="author" content="Kelompok Hukum Keluarga Islam" />
+  <meta property="og:title" content="LexFamilia – Pusat Informasi Hukum Keluarga Islam" />
+  <meta property="og:description" content="Media edukasi modern tentang hukum keluarga Islam, keluarga sakinah, hak dan kewajiban, serta peraturan di Indonesia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/logo-lexfamilia.jpeg" />
+  <link rel="icon" href="assets/images/logo-lexfamilia.jpeg" />
+
+  <!-- Google Fonts, Font Awesome, AOS Animation -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-label="Loading">
+    <div class="loader-card">
+      <div class="loader-logo">
+        <img src="assets/images/logo-lexfamilia.jpeg" alt="Logo LexFamilia" onerror="this.style.display='none'" />
+        <i class="fa-solid fa-scale-balanced"></i>
+      </div>
+      <h1>LexFamilia</h1>
+      <p>Memuat LexFamilia...</p>
+      <div class="spinner" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar" id="navbar" aria-label="Navigasi Utama">
+    <a href="#home" class="brand" aria-label="LexFamilia Home">
+      <img src="assets/images/logo-lexfamilia.jpeg" alt="Logo LexFamilia" onerror="this.style.display='none'" />
+      <span>Lex<strong>Familia</strong></span>
+    </a>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#tentang" class="nav-link">Tentang</a></li>
+      <li><a href="#materi" class="nav-link">Materi</a></li>
+      <li><a href="#timeline" class="nav-link">Timeline</a></li>
+      <li><a href="#galeri" class="nav-link">Galeri</a></li>
+      <li><a href="#profil" class="nav-link">Profil Kelompok</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#kontak" class="nav-link">Kontak</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="circle-btn" id="darkToggle" type="button" aria-label="Ubah Dark Mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="circle-btn hamburger" id="hamburger" type="button" aria-label="Buka Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero section-observe" id="home">
+    <div class="particle-layer" id="particleLayer" aria-hidden="true"></div>
+    <div class="floating-law-icons" aria-hidden="true">
+      <span><i class="fa-solid fa-scale-balanced"></i></span>
+      <span><i class="fa-solid fa-gavel"></i></span>
+      <span><i class="fa-solid fa-book-quran"></i></span>
+      <span><i class="fa-solid fa-scroll"></i></span>
+      <span><i class="fa-solid fa-landmark"></i></span>
+      <span><i class="fa-solid fa-ring"></i></span>
+      <span><i class="fa-solid fa-children"></i></span>
+      <span><i class="fa-solid fa-house-chimney-heart"></i></span>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+        <p class="hero-kicker"><i class="fa-solid fa-scale-balanced"></i> Pusat Informasi Hukum Keluarga Islam</p>
+        <h1>Hukum Keluarga <span>Islam</span></h1>
+        <p class="hero-desc">
+          Memahami prinsip, hak dan kewajiban, serta penerapan hukum keluarga Islam berdasarkan Al-Qur'an,
+          Hadis, dan peraturan perundang-undangan di Indonesia.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-gold" href="#materi"><i class="fa-solid fa-book-open-reader"></i> Pelajari Sekarang</a>
+          <a class="btn btn-glass" href="#tentang"><i class="fa-solid fa-circle-info"></i> Tentang Kami</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Statistik Website">
+          <div class="hero-stat" data-aos="fade-up" data-aos-delay="100">
+            <strong><span class="counter" data-target="6">0</span>+</strong>
+            <small>Materi Utama</small>
+          </div>
+          <div class="hero-stat" data-aos="fade-up" data-aos-delay="180">
+            <strong><span class="counter" data-target="15">0</span>+</strong>
+            <small>Topik Pembelajaran</small>
+          </div>
+          <div class="hero-stat" data-aos="fade-up" data-aos-delay="260">
+            <strong><span class="counter" data-target="8">0</span></strong>
+            <small>Anggota Kelompok</small>
+          </div>
+          <div class="hero-stat" data-aos="fade-up" data-aos-delay="340">
+            <strong><span class="counter" data-target="100">0</span>%</strong>
+            <small>Responsive</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="law-orbit" id="lawOrbit">
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+          <div class="law-icon-card card-one"><i class="fa-solid fa-gavel"></i></div>
+          <div class="law-icon-card card-two"><i class="fa-solid fa-book-quran"></i></div>
+          <div class="law-icon-card card-three"><i class="fa-solid fa-landmark"></i></div>
+          <div class="law-icon-card card-four"><i class="fa-solid fa-file-signature"></i></div>
+          <div class="hero-logo-wrap">
+            <img src="assets/images/logo-lexfamilia.jpeg" alt="Logo LexFamilia" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="logo-fallback"><i class="fa-solid fa-scale-balanced"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="hero-wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,87 C170,125 293,45 455,75 C641,111 730,148 928,82 C1129,16 1265,47 1440,86 L1440,130 L0,130 Z"></path>
+    </svg>
+  </header>
+
+  <main>
+    <!-- Tentang Website -->
+    <section class="section about section-observe" id="tentang">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-building-columns"></i> Tentang Website</span>
+          <h2>Media Edukasi Hukum Keluarga Islam</h2>
+          <p>
+            LexFamilia dibuat untuk menyajikan materi hukum keluarga Islam secara terstruktur, mudah dipahami,
+            dan tetap memiliki tampilan elegan seperti website firma hukum modern.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal" data-aos="fade-right">
+            <h3>LexFamilia</h3>
+            <p>
+              Website ini dibuat sebagai media edukasi mengenai Hukum Keluarga Islam. Materi disusun berdasarkan
+              sumber hukum Islam serta peraturan perundang-undangan yang berlaku di Indonesia agar dapat menjadi
+              referensi pembelajaran bagi mahasiswa maupun masyarakat umum.
+            </p>
+            <blockquote>
+              “Membangun Pemahaman Hukum Keluarga Islam untuk Mewujudkan Keluarga Sakinah.”
+            </blockquote>
+            <div class="about-points">
+              <span><i class="fa-solid fa-check"></i> Materi ringkas dan jelas</span>
+              <span><i class="fa-solid fa-check"></i> Tampilan interaktif</span>
+              <span><i class="fa-solid fa-check"></i> Fokus edukasi</span>
+            </div>
+          </article>
+
+          <article class="illustration-card reveal" data-aos="fade-left">
+            <div class="islamic-pattern"></div>
+            <div class="illustration-main">
+              <i class="fa-solid fa-scale-balanced"></i>
+              <i class="fa-solid fa-book-quran"></i>
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <h3>Hukum, Keluarga, dan Nilai Islam</h3>
+            <p>
+              Ilustrasi ini menggambarkan hubungan antara prinsip hukum, nilai keislaman, dan tujuan membangun keluarga
+              yang tenteram, adil, serta penuh kasih sayang.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materi -->
+    <section class="section materials section-observe" id="materi">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-book-open"></i> Materi</span>
+          <h2>Materi Hukum Keluarga Islam</h2>
+          <p>
+            Klik salah satu kartu untuk membuka penjelasan lengkap dalam modal popup tanpa berpindah halaman.
+          </p>
+        </div>
+
+        <div class="material-grid">
+          <article class="material-card reveal" data-modal="hakikat" data-aos="fade-up">
+            <div class="material-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <span class="material-number">01</span>
+            <h3>Hakikat Hukum Keluarga Islam</h3>
+            <p>Pengertian, tujuan, ruang lingkup, dasar hukum, dan contoh penerapan dalam kehidupan keluarga muslim.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="material-card reveal" data-modal="prinsip" data-aos="fade-up" data-aos-delay="80">
+            <div class="material-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+            <span class="material-number">02</span>
+            <h3>Prinsip-Prinsip Dasar</h3>
+            <p>Keadilan, musyawarah, kasih sayang, tanggung jawab, kesetaraan hak, dan perlindungan anak.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="material-card reveal" data-modal="hak-kewajiban" data-aos="fade-up" data-aos-delay="160">
+            <div class="material-icon"><i class="fa-solid fa-ring"></i></div>
+            <span class="material-number">03</span>
+            <h3>Hak dan Kewajiban Suami Istri</h3>
+            <p>Hak istri, hak suami, kewajiban bersama, mahar, nafkah, pendidikan anak, dan komunikasi keluarga.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="material-card reveal" data-modal="sakinah" data-aos="fade-up">
+            <div class="material-icon"><i class="fa-solid fa-house-chimney-heart"></i></div>
+            <span class="material-number">04</span>
+            <h3>Keluarga Sakinah</h3>
+            <p>Makna sakinah, mawaddah, warahmah, cara mewujudkan, peran orang tua, dan contoh nyata.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="material-card reveal" data-modal="peraturan" data-aos="fade-up" data-aos-delay="80">
+            <div class="material-icon"><i class="fa-solid fa-landmark"></i></div>
+            <span class="material-number">05</span>
+            <h3>Peraturan di Indonesia</h3>
+            <p>UU Perkawinan, perubahan UU, KHI, Pengadilan Agama, hak anak, perceraian, hak asuh, dan waris.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="material-card reveal" data-modal="sengketa" data-aos="fade-up" data-aos-delay="160">
+            <div class="material-icon"><i class="fa-solid fa-people-arrows"></i></div>
+            <span class="material-number">06</span>
+            <h3>Penyelesaian Sengketa Keluarga</h3>
+            <p>Musyawarah, mediasi, konsultasi, dan penyelesaian sengketa melalui lembaga yang berwenang.</p>
+            <button class="read-more" type="button">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section timeline-section section-observe" id="timeline">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-timeline"></i> Timeline</span>
+          <h2>Alur Kehidupan Keluarga dalam Perspektif Hukum</h2>
+          <p>Timeline vertikal ini menggambarkan perjalanan keluarga mulai dari khitbah sampai penyelesaian sengketa.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal" data-aos="fade-right">
+            <div class="timeline-dot"><i class="fa-solid fa-comments"></i></div>
+            <div class="timeline-content">
+              <h3>Khitbah</h3>
+              <p>Tahap pengenalan dan keseriusan menuju pernikahan dengan menjaga adab, niat baik, serta keterlibatan keluarga.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-aos="fade-left">
+            <div class="timeline-dot"><i class="fa-solid fa-file-signature"></i></div>
+            <div class="timeline-content">
+              <h3>Akad Nikah</h3>
+              <p>Ikatan sah antara laki-laki dan perempuan melalui ijab kabul, wali, saksi, mahar, dan ketentuan yang berlaku.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-aos="fade-right">
+            <div class="timeline-dot"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div class="timeline-content">
+              <h3>Hak dan Kewajiban</h3>
+              <p>Suami dan istri saling memenuhi hak, menjalankan kewajiban, serta menjaga kehormatan dan ketenteraman keluarga.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-aos="fade-left">
+            <div class="timeline-dot"><i class="fa-solid fa-house-chimney-heart"></i></div>
+            <div class="timeline-content">
+              <h3>Kehidupan Rumah Tangga</h3>
+              <p>Kehidupan keluarga dibangun melalui komunikasi, kerja sama, tanggung jawab, dan kasih sayang.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-aos="fade-right">
+            <div class="timeline-dot"><i class="fa-solid fa-child-reaching"></i></div>
+            <div class="timeline-content">
+              <h3>Pendidikan Anak</h3>
+              <p>Orang tua memiliki tanggung jawab mendidik, melindungi, dan membimbing anak secara agama, moral, dan sosial.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-aos="fade-left">
+            <div class="timeline-dot"><i class="fa-solid fa-handshake-angle"></i></div>
+            <div class="timeline-content">
+              <h3>Penyelesaian Sengketa</h3>
+              <p>Masalah keluarga sebaiknya diselesaikan dengan musyawarah, mediasi, dan jalur hukum jika diperlukan.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="section gallery-section section-observe" id="galeri">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-images"></i> Galeri</span>
+          <h2>Galeri Visual Hukum dan Pendidikan</h2>
+          <p>Grid responsive dengan efek zoom dan lightbox untuk memperkuat suasana edukatif.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-card reveal" type="button" data-title="Pengadilan Agama" data-img="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" alt="Pengadilan Agama" />
+            <span><i class="fa-solid fa-landmark"></i> Pengadilan Agama</span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-title="Buku Hukum" data-img="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in" data-aos-delay="80">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="Buku Hukum" />
+            <span><i class="fa-solid fa-book"></i> Buku Hukum</span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-title="Al-Qur'an" data-img="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in" data-aos-delay="160">
+            <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80" alt="Al-Qur'an" />
+            <span><i class="fa-solid fa-book-quran"></i> Al-Qur'an</span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-title="Sidang" data-img="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=80" alt="Sidang" />
+            <span><i class="fa-solid fa-gavel"></i> Sidang</span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-title="Pernikahan Islami" data-img="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in" data-aos-delay="80">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Pernikahan Islami" />
+            <span><i class="fa-solid fa-ring"></i> Pernikahan Islami</span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-title="Diskusi Mahasiswa" data-img="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80" data-aos="zoom-in" data-aos-delay="160">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Diskusi Mahasiswa" />
+            <span><i class="fa-solid fa-user-graduate"></i> Diskusi Mahasiswa</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil Kelompok -->
+    <section class="section profile-section section-observe" id="profil">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-users"></i> Profil Kelompok</span>
+          <h2>Anggota Kelompok</h2>
+          <p>Profil anggota kelompok Hukum Keluarga Islam dari UIN Sunan Gunung Djati Bandung.</p>
+        </div>
+
+        <div class="profile-grid">
+          <article class="group-photo-card reveal" data-aos="fade-right">
+            <div class="photo-frame">
+              <img src="assets/images/foto-kelompok.jpg" alt="Foto kelompok LexFamilia" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+              <div class="photo-fallback">
+                <i class="fa-solid fa-users"></i>
+                <p>Foto kelompok belum tersedia</p>
+              </div>
+            </div>
+            <div class="photo-caption">
+              <h3>Kelompok Hukum Keluarga Islam</h3>
+              <p>Website ini disusun sebagai media pembelajaran interaktif bertema hukum keluarga Islam.</p>
+            </div>
+          </article>
+
+          <div class="member-grid" data-aos="fade-left">
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Abi Abdillah</h3><p>1253010118</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Haura Tri Adilah</h3><p>1253010129</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Desfita Khairin Nafisya</h3><p>1253010114</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Nayla Ayu Nurhisan</h3><p>1253010094</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Muhammad Danar Lingga Abidal</h3><p>1253010130</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Sendi Wijaya Kusuma</h3><p>1253010142</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Zalfa Laila Karlan</h3><p>1253010126</p>
+            </article>
+            <article class="member-card reveal">
+              <span class="avatar"><i class="fa-solid fa-user"></i></span>
+              <h3>Ramadhana</h3><p>1253010134</p>
+            </article>
+            <article class="university-card reveal">
+              <i class="fa-solid fa-building-columns"></i>
+              <div>
+                <strong>Universitas</strong>
+                <p>UIN Sunan Gunung Djati Bandung</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section section-observe" id="faq">
+      <div class="container">
+        <div class="section-heading light" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-circle-question"></i> FAQ</span>
+          <h2>Pertanyaan Umum</h2>
+          <p>Accordion interaktif yang menjawab pertanyaan penting seputar hukum keluarga Islam.</p>
+        </div>
+
+        <div class="faq-list" data-aos="fade-up">
+          <article class="faq-item open">
+            <button class="faq-question" type="button">Apa itu hukum keluarga Islam? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Hukum keluarga Islam adalah seperangkat ketentuan yang mengatur hubungan keluarga dalam Islam, mulai dari perkawinan, hak dan kewajiban suami istri, hubungan orang tua dan anak, nafkah, perwalian, perceraian, hingga waris. Tujuan utamanya adalah menjaga ketertiban keluarga, melindungi hak anggota keluarga, dan membangun kehidupan rumah tangga yang adil serta penuh kasih sayang.</p></div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">Apa tujuan keluarga sakinah? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Keluarga sakinah bertujuan menciptakan ketenteraman, rasa aman, dan kebahagiaan dalam rumah tangga. Konsep ini tidak hanya berkaitan dengan keharmonisan emosional, tetapi juga mencakup tanggung jawab, komunikasi, keadilan, pemenuhan hak, pendidikan anak, dan penyelesaian masalah secara bijak.</p></div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">Apa saja hak istri? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Hak istri antara lain memperoleh mahar, nafkah sesuai kemampuan suami, perlakuan yang baik, perlindungan, penghormatan, tempat tinggal yang layak, serta kesempatan untuk berkembang dalam pendidikan dan kehidupan sosial. Hak ini harus dipahami sebagai bagian dari prinsip keadilan dan kasih sayang dalam keluarga.</p></div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">Apa dasar hukum perkawinan? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Dasar hukum perkawinan dalam Islam merujuk pada Al-Qur'an, Hadis, dan pendapat ulama. Dalam konteks Indonesia, perkawinan juga diatur oleh Undang-Undang Perkawinan, perubahannya, Kompilasi Hukum Islam, dan ketentuan administratif yang berlaku.</p></div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">Bagaimana penyelesaian sengketa keluarga? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Sengketa keluarga sebaiknya diselesaikan terlebih dahulu melalui komunikasi, musyawarah, dan mediasi keluarga. Jika tidak menemukan penyelesaian, para pihak dapat meminta bantuan mediator, tokoh yang dipercaya, konsultan hukum, atau lembaga peradilan yang berwenang sesuai jenis perkaranya.</p></div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">Apa itu Kompilasi Hukum Islam? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Kompilasi Hukum Islam atau KHI adalah pedoman hukum Islam di Indonesia yang banyak digunakan dalam lingkungan Peradilan Agama. KHI memuat ketentuan tentang perkawinan, kewarisan, dan perwakafan, sehingga sering menjadi rujukan dalam perkara keluarga muslim.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section contact-section section-observe" id="kontak">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-envelope-open-text"></i> Kontak</span>
+          <h2>Hubungi Kami</h2>
+          <p>Informasi jurusan, nomor kelompok, email, Instagram, dan form kontak simulasi.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info reveal" data-aos="fade-right">
+            <h3>Informasi Jurusan</h3>
+            <a class="info-card" href="https://www.google.com/maps/search/?api=1&query=Fakultas%20Syariah%20dan%20Hukum%20UIN%20Sunan%20Gunung%20Djati%20Bandung" target="_blank" rel="noopener">
+              <i class="fa-solid fa-location-dot"></i>
+              <span><strong>Alamat</strong>Fakultas Syari'ah dan Hukum<br />UIN Sunan Gunung Djati Bandung</span>
+            </a>
+            <a class="info-card" href="tel:+6281573783179">
+              <i class="fa-solid fa-phone"></i>
+              <span><strong>Nomor Kelompok</strong>081573783179</span>
+            </a>
+            <a class="info-card" href="mailto:abiabdillah611@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span><strong>Email</strong>abiabdillah611@gmail.com</span>
+            </a>
+
+            <div class="instagram-box">
+              <h4><i class="fa-brands fa-instagram"></i> Instagram</h4>
+              <div class="instagram-list">
+                <a href="https://instagram.com/hw_dlh" target="_blank" rel="noopener">@hw_dlh</a>
+                <a href="https://instagram.com/fitaakhrnn" target="_blank" rel="noopener">@fitaakhrnn</a>
+                <a href="https://instagram.com/abaysiuu_" target="_blank" rel="noopener">@abaysiuu_</a>
+                <a href="https://instagram.com/rama_achoyyy" target="_blank" rel="noopener">@rama_achoyyy</a>
+                <a href="https://instagram.com/linggaabdl" target="_blank" rel="noopener">@linggaabdl</a>
+                <a href="https://instagram.com/zalfaalailaa" target="_blank" rel="noopener">@zalfaalailaa</a>
+                <a href="https://instagram.com/_cloudrussell" target="_blank" rel="noopener">@_cloudrussell</a>
+                <a href="https://instagram.com/naaylaa.an" target="_blank" rel="noopener">@naaylaa.an</a>
+              </div>
+            </div>
+          </aside>
+
+          <form class="contact-form reveal" id="contactForm" novalidate data-aos="fade-left">
+            <h3>Kirim Pesan</h3>
+            <p class="form-note">Form ini bersifat simulasi. Untuk menghubungi kelompok secara langsung, gunakan email atau nomor telepon yang tersedia.</p>
+            <label>
+              <span>Nama</span>
+              <input type="text" id="nameInput" name="nama" placeholder="Masukkan nama kamu" autocomplete="name" />
+              <small class="error-message"></small>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" id="emailInput" name="email" placeholder="nama@email.com" autocomplete="email" />
+              <small class="error-message"></small>
+            </label>
+            <label>
+              <span>Pesan</span>
+              <textarea id="messageInput" name="pesan" placeholder="Tulis pesan kamu..."></textarea>
+              <small class="error-message"></small>
+            </label>
+            <button class="btn btn-gold" type="submit"><i class="fa-solid fa-paper-plane"></i> Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-brand">
+          <img src="assets/images/logo-lexfamilia.jpeg" alt="Logo LexFamilia" onerror="this.style.display='none'" />
+          <div>
+            <h2>LexFamilia</h2>
+            <p>Pusat Informasi Hukum Keluarga Islam</p>
+          </div>
+        </div>
+        <p>Membangun pemahaman hukum keluarga Islam untuk mewujudkan keluarga sakinah.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h3>Navigasi</h3>
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#materi">Materi</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#profil">Profil Kelompok</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+
+      <div class="footer-social">
+        <h3>Sosial Media</h3>
+        <div class="social-icons">
+          <a href="https://instagram.com/hw_dlh" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:abiabdillah611@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+6281573783179" aria-label="Telepon"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 LexFamilia. Kelompok Hukum Keluarga Islam.
+    </div>
+  </footer>
+
+  <!-- Modal Materi -->
+  <div class="modal" id="materialModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Tutup Modal" data-close-modal><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-icon" id="modalIcon"><i class="fa-solid fa-scale-balanced"></i></div>
+      <h2 id="modalTitle">Judul Materi</h2>
+      <div class="modal-body" id="modalBody"></div>
+    </article>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <figure class="lightbox-content">
+      <button class="lightbox-close" type="button" aria-label="Tutup Galeri" data-close-lightbox><i class="fa-solid fa-xmark"></i></button>
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Success Popup -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Pesan berhasil dikirim secara simulasi.</span>
+  </div>
+
+  <!-- Back To Top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
